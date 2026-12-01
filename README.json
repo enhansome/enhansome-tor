@@ -81,7 +81,7 @@
             "open_issues": 7,
             "owner": "DedSecInside",
             "repo": "TorBot",
-            "stars": 5252,
+            "stars": 5274,
             "topics": [
               "algorithm",
               "crawler",
@@ -217,11 +217,11 @@
             "id": 120651415,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T17:46:10Z",
-            "open_issues": 40,
+            "last_commit": "2026-11-30T22:00:14Z",
+            "open_issues": 43,
             "owner": "ooni",
             "repo": "probe-cli",
-            "stars": 303,
+            "stars": 302,
             "topics": []
           },
           "first_seen": "2026-09-23T20:25:45.265Z"
@@ -458,11 +458,11 @@
             "id": 271984275,
             "language": "Go",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T08:29:16Z",
+            "last_commit": "2026-11-30T17:40:39Z",
             "open_issues": 65,
             "owner": "wabarc",
             "repo": "wayback",
-            "stars": 2264,
+            "stars": 2265,
             "topics": [
               "archive",
               "har",
@@ -765,11 +765,11 @@
             "id": 116739828,
             "language": "Go",
             "license": "ISC",
-            "last_commit": "2026-11-29T20:47:34Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-01T03:51:37Z",
+            "open_issues": 11,
             "owner": "DNSCrypt",
             "repo": "dnscrypt-proxy",
-            "stars": 13895,
+            "stars": 13899,
             "topics": [
               "anonymized",
               "anonymized-dns",
@@ -830,7 +830,7 @@
             "open_issues": 2,
             "owner": "Ayms",
             "repo": "node-Tor",
-            "stars": 718,
+            "stars": 717,
             "topics": []
           },
           "first_seen": "2026-08-29T00:58:58.821Z"
@@ -878,7 +878,7 @@
             "open_issues": 479,
             "owner": "freedomofpress",
             "repo": "securedrop",
-            "stars": 3897,
+            "stars": 3899,
             "topics": [
               "flask-application",
               "hacktoberfest",
@@ -902,7 +902,7 @@
             "id": 831684951,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T06:04:11Z",
+            "last_commit": "2026-12-01T04:11:47Z",
             "open_issues": 10,
             "owner": "openwhistle",
             "repo": "OpenWhistle",
@@ -937,7 +937,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:09:33.670Z",
+    "last_updated": "2026-12-01T07:44:56.185Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Tor related projects, articles, papers, etc",
